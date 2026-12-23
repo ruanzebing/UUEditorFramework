@@ -1,0 +1,15 @@
+# IDE
+.idea/
+
+# 虚拟环境
+.venv/
+
+# Python 缓存
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# 运行产物
+OutPuts/log/
+OutPuts/screenshots/
+OutPuts/reports/
